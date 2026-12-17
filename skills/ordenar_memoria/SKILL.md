@@ -1,5 +1,9 @@
 # Ordenar la memoria
 
+- **Se pide así:** «Haz limpieza de memoria»
+- **Necesita:** Nada.
+- **Requiere tu permiso:** borrar o cambiar recuerdos.
+
 Primero se enseña. Solo se cambia lo que el usuario apruebe.
 
 1. Lee `MEMORY.md`, `USER.md`, `SOUL.md` y `AGENTS.md`.

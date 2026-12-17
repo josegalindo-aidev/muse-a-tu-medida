@@ -1,5 +1,9 @@
 # Comparar compras
 
+- **Se pide así:** «¿Cuál de estos dos me conviene?»
+- **Necesita:** Enlaces o datos de las ofertas.
+- **Requiere tu permiso:** comprar o añadir al carrito.
+
 1. Confirma que se compara lo mismo: modelo, talla, capacidad, estado nuevo o usado, y duración si es una tarifa.
    Si no coincide, dilo antes que nada.
 2. Calcula el **precio final** de cada opción: precio, envío, tasas y cuotas obligatorias. Un descuento solo cuenta si el

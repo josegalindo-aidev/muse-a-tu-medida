@@ -1,0 +1,5 @@
+name: "reclamar_o_devolver"
+title: "Reclamar o devolver"
+description: "Usar cuando el usuario quiera devolver una compra, reclamar un cobro, un pedido que no llega o un servicio que ha fallado."
+category: "Work and knowledge"
+include_in_prompt: false

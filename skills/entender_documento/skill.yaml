@@ -1,0 +1,5 @@
+name: "entender_documento"
+title: "Entender un documento"
+description: "Usar cuando el usuario comparta una carta, factura, contrato o aviso y quiera saber qué dice o qué tiene que hacer."
+category: "Work and knowledge"
+include_in_prompt: false

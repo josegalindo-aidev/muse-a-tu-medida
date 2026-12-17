@@ -30,13 +30,20 @@ conversaciones, y se pierden si borras la cuenta o usas **Reset**.
 
 ## Qué sabe hacer
 
-| Base | Opcionales |
+| Superpoder | Di, por ejemplo |
 |---|---|
-| Copias de seguridad | Comparar compras |
-| Revisar antes de enviar | Aprender de tus correcciones |
-| Preparar la semana | Parte de tu tienda (Shopify) |
-| Ordenar la memoria | Mover un vídeo |
-| | Publicar en tu web (GitHub) |
+| Copia de seguridad | «Guarda una copia» |
+| Revisar antes de enviar | «Revisa esto antes de mandarlo» |
+| Preparar la semana | «Prepárame la semana» |
+| Ordenar la memoria | «Haz limpieza de memoria» |
+| Recordar mis correcciones | «Apunta esto para que no vuelva a pasar» |
+| Comparar compras | «¿Cuál de estos dos me conviene?» |
+| Entender un documento | «Explícame esta carta» |
+| Reclamar o devolver | «Quiero reclamar este pedido» |
+| Vencimientos | «Avísame antes de que caduque el seguro» |
+
+Los cuatro primeros son la base; los demás se proponen según tus respuestas. Más frases en
+[ejemplos](docs/EJEMPLOS.md).
 
 ## Seguridad
 

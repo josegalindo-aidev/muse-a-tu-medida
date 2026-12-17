@@ -1,5 +1,0 @@
-name: "parte_de_la_tienda"
-title: "Parte de la tienda"
-description: "Usar cuando el usuario pida el estado de su tienda online, revisar pedidos o stock, o preparar respuestas a clientes."
-category: "Work and knowledge"
-include_in_prompt: false

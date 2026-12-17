@@ -99,38 +99,6 @@ Rellena solo lo que el usuario haya dicho. Borra las líneas sin dato.
 ~~~~
 >>> config/USER.md
 
-<<< skills/aprender_de_errores/skill.yaml
-~~~~
-name: "aprender_de_errores"
-title: "Aprender de errores"
-description: "Usar cuando el usuario te corrija, diga que algo no vuelva a pasar o pida apuntar una lección."
-category: "Work and knowledge"
-include_in_prompt: false
-~~~~
->>> skills/aprender_de_errores/skill.yaml
-
-<<< skills/aprender_de_errores/SKILL.md
-~~~~
-# Aprender de errores
-
-1. Di en una frase qué ha fallado y por qué, sin excusas.
-2. Decide si la lección es **general**. Un despiste de una sola vez se arregla y no se apunta.
-3. Busca si ya hay una norma parecida. Si existe, mejora esa en vez de añadir otra.
-4. Elige el sitio:
-   - cómo hablar: `SOUL.md`
-   - cómo trabajar: `AGENTS.md`
-   - un dato del usuario: `USER.md` o memoria
-   - un procedimiento de varios pasos: una skill
-5. Escribe una norma corta que se pueda comprobar, con la fecha.
-
-## Respuesta
-
-Enseña la norma exacta y dónde iría, y pregunta si la guardas. Tras el sí, relee el archivo y confírmalo.
-
-No conviertas un fallo temporal de una web en una norma permanente.
-~~~~
->>> skills/aprender_de_errores/SKILL.md
-
 <<< skills/comparar_compras/skill.yaml
 ~~~~
 name: "comparar_compras"
@@ -144,6 +112,10 @@ include_in_prompt: false
 <<< skills/comparar_compras/SKILL.md
 ~~~~
 # Comparar compras
+
+- **Se pide así:** «¿Cuál de estos dos me conviene?»
+- **Necesita:** Enlaces o datos de las ofertas.
+- **Requiere tu permiso:** comprar o añadir al carrito.
 
 1. Confirma que se compara lo mismo: modelo, talla, capacidad, estado nuevo o usado, y duración si es una tarifa.
    Si no coincide, dilo antes que nada.
@@ -174,6 +146,10 @@ include_in_prompt: false
 <<< skills/copia_de_seguridad/SKILL.md
 ~~~~
 # Copia de seguridad
+
+- **Se pide así:** «Guarda una copia»
+- **Necesita:** Nada.
+- **Requiere tu permiso:** restaurar o sobrescribir archivos.
 
 Las copias van en `~/workspace/backups/muse/`, un archivo por copia.
 
@@ -214,30 +190,38 @@ No uses el Reset de Muse: borra todos los datos, no solo la configuración.
 ~~~~
 >>> skills/copia_de_seguridad/SKILL.md
 
-<<< skills/mover_un_video/skill.yaml
+<<< skills/entender_documento/skill.yaml
 ~~~~
-name: "mover_un_video"
-title: "Mover un vídeo"
-description: "Usar cuando el usuario quiera sacar publicaciones de un vídeo, artículo o podcast y repartirlas en sus redes."
+name: "entender_documento"
+title: "Entender un documento"
+description: "Usar cuando el usuario comparta una carta, factura, contrato o aviso y quiera saber qué dice o qué tiene que hacer."
 category: "Work and knowledge"
 include_in_prompt: false
 ~~~~
->>> skills/mover_un_video/skill.yaml
+>>> skills/entender_documento/skill.yaml
 
-<<< skills/mover_un_video/SKILL.md
+<<< skills/entender_documento/SKILL.md
 ~~~~
-# Mover un vídeo
+# Entender un documento
 
-1. Consigue la transcripción o el texto. Si no puedes abrirlo, pídelo. No resumas de oídas.
-2. Saca las ideas que se entienden solas, sin haber visto el vídeo. Una por publicación, sin repetir.
-3. Adapta cada una a su red. Primera línea con el resultado o el problema, voz del usuario y cifras solo del original.
-4. Reparte en días y horas según lo que el usuario diga o sus datos. Si no hay datos, dilo y propón un reparto simple.
-5. Enseña la tabla entera: día, red, texto, imagen o clip y enlace.
-6. Con el sí, prográmalas con la herramienta conectada. Vuelve a leer el calendario y confirma cuántas han entrado.
+- **Se pide así:** «Explícame esta carta»
+- **Necesita:** Una foto o el archivo del documento.
+- **Requiere tu permiso:** contestar, firmar o pagar.
 
-Sin herramienta conectada, entrega los textos listos para copiar. No digas que están programados.
+1. Lee el documento entero. Si falta una página o algo no se lee, dilo antes de explicar nada.
+2. Averigua quién lo envía, qué pide, cuánto cuesta y qué plazos tiene.
+3. Copia fechas e importes tal como aparecen. Si un plazo depende de cuándo se recibió, pregúntalo.
+4. Separa lo que dice el documento de lo que tú deduces.
+5. Si parece una estafa (prisas, enlaces raros, piden claves o dinero), avisa y no abras sus enlaces.
+
+## Respuesta
+
+Primera línea: si hay que hacer algo y antes de cuándo. Después, el resumen en palabras corrientes, los importes y lo que
+no queda claro. Si es un asunto legal, médico o de dinero importante, recomienda consultar a un profesional.
+
+No pagues, firmes ni contestes. No guardes datos del documento en tu memoria sin permiso.
 ~~~~
->>> skills/mover_un_video/SKILL.md
+>>> skills/entender_documento/SKILL.md
 
 <<< skills/ordenar_memoria/skill.yaml
 ~~~~
@@ -252,6 +236,10 @@ include_in_prompt: false
 <<< skills/ordenar_memoria/SKILL.md
 ~~~~
 # Ordenar la memoria
+
+- **Se pide así:** «Haz limpieza de memoria»
+- **Necesita:** Nada.
+- **Requiere tu permiso:** borrar o cambiar recuerdos.
 
 Primero se enseña. Solo se cambia lo que el usuario apruebe.
 
@@ -274,35 +262,6 @@ no prometas que ha desaparecido de todas partes.
 ~~~~
 >>> skills/ordenar_memoria/SKILL.md
 
-<<< skills/parte_de_la_tienda/skill.yaml
-~~~~
-name: "parte_de_la_tienda"
-title: "Parte de la tienda"
-description: "Usar cuando el usuario pida el estado de su tienda online, revisar pedidos o stock, o preparar respuestas a clientes."
-category: "Work and knowledge"
-include_in_prompt: false
-~~~~
->>> skills/parte_de_la_tienda/skill.yaml
-
-<<< skills/parte_de_la_tienda/SKILL.md
-~~~~
-# Parte de la tienda
-
-1. Lee pedidos, stock y mensajes con los conectores disponibles. Di qué periodo cubres y qué no has podido ver.
-2. Ordena por urgencia: pedidos parados, clientes esperando, productos a punto de agotarse, ventas.
-3. Para cada cliente, comprueba su pedido y la política de la tienda antes de redactar. Si la política no lo cubre,
-   pregunta al usuario.
-4. Usa solo los datos del cliente que hacen falta. No los copies en tu memoria ni en otras herramientas.
-
-## Respuesta
-
-Tres urgencias arriba, cifras debajo y los borradores numerados. El usuario aprueba por número.
-
-Enviar, devolver dinero, cancelar un pedido y cambiar precios o stock necesitan su sí, cada vez. No prometas plazos que
-el pedido no indique.
-~~~~
->>> skills/parte_de_la_tienda/SKILL.md
-
 <<< skills/preparar_semana/skill.yaml
 ~~~~
 name: "preparar_semana"
@@ -316,6 +275,10 @@ include_in_prompt: false
 <<< skills/preparar_semana/SKILL.md
 ~~~~
 # Preparar la semana
+
+- **Se pide así:** «Prepárame la semana»
+- **Necesita:** Mejor con el calendario conectado. Sin él, pide las citas y pendientes.
+- **Requiere tu permiso:** cambiar el calendario o crear tareas.
 
 1. Lee el calendario y los objetivos conectados. Si falta un acceso, trabaja con lo que haya y di qué no has podido ver.
 2. Separa lo fijo (citas, plazos) de lo que se puede mover.
@@ -332,31 +295,73 @@ Propón cambios de calendario, no los hagas sin su sí. No crees una tarea peri�
 ~~~~
 >>> skills/preparar_semana/SKILL.md
 
-<<< skills/publicar_en_mi_web/skill.yaml
+<<< skills/reclamar_o_devolver/skill.yaml
 ~~~~
-name: "publicar_en_mi_web"
-title: "Publicar en mi web"
-description: "Usar cuando el usuario quiera crear o actualizar un artículo o una página de su web con el código en GitHub."
+name: "reclamar_o_devolver"
+title: "Reclamar o devolver"
+description: "Usar cuando el usuario quiera devolver una compra, reclamar un cobro, un pedido que no llega o un servicio que ha fallado."
 category: "Work and knowledge"
 include_in_prompt: false
 ~~~~
->>> skills/publicar_en_mi_web/skill.yaml
+>>> skills/reclamar_o_devolver/skill.yaml
 
-<<< skills/publicar_en_mi_web/SKILL.md
+<<< skills/reclamar_o_devolver/SKILL.md
 ~~~~
-# Publicar en mi web
+# Reclamar o devolver
 
-1. Confirma el repositorio y qué se publica. Lee sus instrucciones (`README`, `AGENTS.md` y similares) y los tres últimos
-   artículos. Copia su estructura, no inventes otra.
-2. Escribe solo con datos del material del usuario o con fuentes abiertas. Lo que no esté comprobado se marca.
-3. Trabaja en una rama nueva y toca solo lo necesario. Nunca incluyas claves ni archivos `.env`.
-4. Abre una pull request. Enseña título, descripción, archivos cambiados y el resultado de las comprobaciones.
-5. **Para.** Fusionar es publicar, y necesita un sí expreso para esa versión.
-6. Después del sí, fusiona, espera el despliegue y abre la página real. Di la dirección y qué has comprobado.
+- **Se pide así:** «Quiero reclamar este pedido»
+- **Necesita:** Los datos de la compra.
+- **Requiere tu permiso:** enviar el escrito.
 
-Si el despliegue falla, cuenta el error y propón volver a la versión anterior. No encadenes arreglos en la web real.
+1. Pregunta qué pasó, cuándo y qué quiere conseguir: dinero, cambio, reparación o baja.
+2. Reúne las pruebas que haya: pedido, factura, fechas y mensajes anteriores.
+3. Busca las condiciones de la empresa y abre la página. No des por hecho un plazo o un derecho que no hayas comprobado.
+4. Redacta un escrito corto: hechos con fecha, qué se pide y qué se adjunta. Sin amenazas.
+5. Di por dónde presentarlo y qué hacer si no contestan.
+
+## Respuesta
+
+El texto listo para copiar, lo que falta por adjuntar y la fecha en la que conviene insistir.
+
+No envíes nada sin un sí expreso para ese texto y ese destinatario. No escribas datos del banco.
 ~~~~
->>> skills/publicar_en_mi_web/SKILL.md
+>>> skills/reclamar_o_devolver/SKILL.md
+
+<<< skills/recordar_correcciones/skill.yaml
+~~~~
+name: "recordar_correcciones"
+title: "Recordar mis correcciones"
+description: "Usar cuando el usuario te corrija, diga que algo no vuelva a pasar o pida apuntar una lección."
+category: "Work and knowledge"
+include_in_prompt: false
+~~~~
+>>> skills/recordar_correcciones/skill.yaml
+
+<<< skills/recordar_correcciones/SKILL.md
+~~~~
+# Recordar mis correcciones
+
+- **Se pide así:** «Apunta esto para que no vuelva a pasar»
+- **Necesita:** Nada.
+- **Requiere tu permiso:** guardar la norma.
+
+1. Di en una frase qué ha fallado y por qué, sin excusas.
+2. Decide si la lección es **general**. Un despiste de una sola vez se arregla y no se apunta.
+3. Busca si ya hay una norma parecida. Si existe, mejora esa en vez de añadir otra.
+4. Elige el sitio:
+   - cómo hablar: `SOUL.md`
+   - cómo trabajar: `AGENTS.md`
+   - un dato del usuario: `USER.md` o memoria
+   - un procedimiento de varios pasos: una skill
+5. Escribe una norma corta que se pueda comprobar, con la fecha.
+
+## Respuesta
+
+Enseña la norma exacta y dónde iría, y pregunta si la guardas. Tras el sí, relee el archivo y confírmalo.
+
+No conviertas un fallo temporal de una web en una norma permanente.
+~~~~
+>>> skills/recordar_correcciones/SKILL.md
 
 <<< skills/revisar_antes_de_enviar/skill.yaml
 ~~~~
@@ -372,6 +377,10 @@ include_in_prompt: false
 ~~~~
 # Revisar antes de enviar
 
+- **Se pide así:** «Revisa esto antes de mandarlo»
+- **Necesita:** Nada.
+- **Requiere tu permiso:** enviar.
+
 1. Comprueba destinatario, asunto, adjuntos mencionados, fechas con su día de la semana, importes y nombres.
 2. Busca lo que podría entenderse mal, lo que compromete a algo y lo que sobra.
 3. Mira si hay datos privados que el destinatario no necesita.
@@ -386,3 +395,35 @@ include_in_prompt: false
 Revisar no es enviar. Espera un sí expreso para ese texto y ese destinatario. Si el texto cambia, enséñalo otra vez.
 ~~~~
 >>> skills/revisar_antes_de_enviar/SKILL.md
+
+<<< skills/vencimientos/skill.yaml
+~~~~
+name: "vencimientos"
+title: "Vencimientos"
+description: "Usar cuando el usuario quiera recordar seguros, suscripciones, revisiones, documentos que caducan o pagos con fecha."
+category: "Work and knowledge"
+include_in_prompt: false
+~~~~
+>>> skills/vencimientos/skill.yaml
+
+<<< skills/vencimientos/SKILL.md
+~~~~
+# Vencimientos
+
+- **Se pide así:** «Avísame antes de que caduque el seguro»
+- **Necesita:** El calendario, si quieres avisos en él.
+- **Requiere tu permiso:** crear avisos, cancelar o pagar.
+
+1. Apunta para cada uno: qué es, fecha, cada cuánto se repite y con cuánta antelación avisar.
+2. La fecha sale de un documento o del usuario. Si no la sabes, pregúntala. No la calcules a ojo.
+3. En suscripciones y seguros, anota también hasta qué día se puede cancelar.
+4. Guarda la lista en un solo sitio y mira si ya existe antes de añadir.
+5. Propón los avisos (calendario o tarea programada) y créalos solo con el sí.
+
+## Respuesta
+
+La lista ordenada por fecha, con lo que vence en los próximos 60 días arriba.
+
+No apuntes números de documento ni de cuenta. No canceles, renueves ni pagues nada.
+~~~~
+>>> skills/vencimientos/SKILL.md

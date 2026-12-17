@@ -1,5 +1,9 @@
 # Copia de seguridad
 
+- **Se pide así:** «Guarda una copia»
+- **Necesita:** Nada.
+- **Requiere tu permiso:** restaurar o sobrescribir archivos.
+
 Las copias van en `~/workspace/backups/muse/`, un archivo por copia.
 
 ## Nombre

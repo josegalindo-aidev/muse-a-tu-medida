@@ -1,5 +1,9 @@
 # Preparar la semana
 
+- **Se pide así:** «Prepárame la semana»
+- **Necesita:** Mejor con el calendario conectado. Sin él, pide las citas y pendientes.
+- **Requiere tu permiso:** cambiar el calendario o crear tareas.
+
 1. Lee el calendario y los objetivos conectados. Si falta un acceso, trabaja con lo que haya y di qué no has podido ver.
 2. Separa lo fijo (citas, plazos) de lo que se puede mover.
 3. Busca choques, desplazamientos imposibles y plazos sin hueco para prepararlos.

@@ -1,5 +1,0 @@
-name: "mover_un_video"
-title: "Mover un vídeo"
-description: "Usar cuando el usuario quiera sacar publicaciones de un vídeo, artículo o podcast y repartirlas en sus redes."
-category: "Work and knowledge"
-include_in_prompt: false

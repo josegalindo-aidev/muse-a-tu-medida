@@ -1,5 +1,5 @@
-name: "aprender_de_errores"
-title: "Aprender de errores"
+name: "recordar_correcciones"
+title: "Recordar mis correcciones"
 description: "Usar cuando el usuario te corrija, diga que algo no vuelva a pasar o pida apuntar una lección."
 category: "Work and knowledge"
 include_in_prompt: false

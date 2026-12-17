@@ -40,7 +40,7 @@ Lo que no conteste se omite: no inventes datos ni dejes corchetes sin rellenar.
 ### 2. Proponer
 
 Recomienda la base (`copia_de_seguridad`, `revisar_antes_de_enviar`, `preparar_semana`, `ordenar_memoria`) y, de las
-demás, solo las que encajen con sus respuestas. `publicar_en_mi_web` es para quien tiene su web en GitHub.
+demás, solo las que encajen con sus respuestas.
 
 Prepara una fusión, nunca una sustitución completa:
 
