@@ -15,6 +15,10 @@ Explícame esta carta y dime si tengo que hacer algo y antes de cuándo. [adjunt
 Apunta que el seguro de [coche o casa] vence el [fecha] y avísame un mes antes.
 ```
 
+```text
+Avísame si me escribe [persona o empresa]. No contestes nada.
+```
+
 ## Compras y reclamaciones
 
 ```text

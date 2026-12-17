@@ -2,6 +2,15 @@
 
 # Consejos de seguridad
 
+## Lo primero que conviene revisar
+
+- **Entrenamiento:** el uso de tus conversaciones para entrenar modelos viene activado. Se cambia en **Ajustes → Controles
+  de datos**.
+- **Borrar no es olvidar del todo:** después de borrar algo, Muse puede seguir recordando lo que aprendió de ello.
+- **Reset no tiene vuelta atrás:** borra conversaciones, archivos, tareas y también tus copias.
+
+Los menús de Muse cambian: si no lo encuentras ahí, pregúntale dónde está.
+
 ## Antes de instalar
 
 - Son instrucciones para un asistente con acceso a tus cosas. Lee lo que instalas, o pídele a Muse que te lo explique.
@@ -18,7 +27,6 @@
 
 - Activa la verificación en dos pasos y mantén al día la app y el dispositivo.
 - Conecta solo lo que vayas a usar, con los permisos justos, y desconecta lo que ya no uses.
-- Si tu cuenta lo permite, desactiva el uso de tus conversaciones para entrenar modelos.
 - Revisa de vez en cuando lo que Muse recuerda de ti («Haz limpieza de memoria»).
 
 ## Mientras lo usas

@@ -1,0 +1,5 @@
+name: "avisos_correo"
+title: "Avisos de correo"
+description: "Usar cuando el usuario quiera que le avises si llega un correo de una persona o sobre un asunto, o quiera ver o quitar esos avisos."
+category: "Work and knowledge"
+include_in_prompt: false

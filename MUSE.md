@@ -16,6 +16,7 @@ Si el usuario no ha dicho qué quiere, pregunta y espera:
 2. Guardar una copia
 3. Ver mis copias
 4. Volver a una copia
+5. Actualizarme
 
 Para las opciones 2, 3 y 4 sigue `skills/copia_de_seguridad/SKILL.md`, que también está en `PAQUETE.md`, aunque la skill
 no esté instalada.
@@ -26,14 +27,24 @@ no esté instalada.
 
 No crees, cambies ni borres nada, tampoco copias, hasta que el usuario diga que sí.
 
-Lee `PAQUETE.md` y tus archivos actuales equivalentes. Di qué versión has leído. Después pregunta **de una en una**, con
+Lee `PAQUETE.md` y tus archivos actuales equivalentes. Después pregunta **de una en una**, con
 dos o tres ejemplos para elegir:
 
 1. ¿Cómo quieres que te llame y a qué te dedicas?
 2. ¿Qué nombre me pones? Puede quedarse el que tengo.
 3. ¿Para qué me vas a usar sobre todo?
-4. ¿Cómo prefieres que te hable y qué te molesta de un asistente?
+4. ¿Cómo prefieres que te hable y qué te molesta de un asistente? Ofrece los tres estilos de abajo.
 5. ¿Qué no debo hacer nunca sin preguntarte?
+
+Los tres estilos, con la misma pregunta como ejemplo («¿llego a la cita de las cinco?»):
+
+| Estilo | Cómo suena | Norma para `SOUL.md` |
+|---|---|---|
+| Directo | «No. Sales a las 16:50 y tardas 25 minutos.» | Frases cortas. La respuesta primero. Sin adornos. |
+| Cercano | «Vas justo: tardas 25 minutos. ¿Aviso de que llegas un poco tarde?» | Tutea, con calidez y sin rodeos. Ofrece el siguiente paso. |
+| Formal | «Me temo que no. El trayecto requiere 25 minutos.» | Trata de usted. Cortés y preciso. |
+
+Puede elegir uno, mezclarlos o describir el suyo.
 
 Lo que no conteste se omite: no inventes datos ni dejes corchetes sin rellenar.
 
@@ -71,3 +82,14 @@ conexión la hace el usuario en los conectores de Muse. Si dice que no, sigue: l
 5. Cuenta qué ha cambiado, dónde está la copia y cómo volver atrás. Propón probarlo en un chat nuevo.
 
 Si se repite con las mismas respuestas, la propuesta correcta es «no hay nada que cambiar».
+
+## Actualizar
+
+Para quien ya lo tiene instalado.
+
+1. Lee `PAQUETE.md` y compáralo con tus archivos y skills. No escribas nada todavía.
+2. Cuenta en palabras corrientes qué hay nuevo, qué ha cambiado y qué perdería. Si el usuario había personalizado algo,
+   dilo y proponlo conservar.
+3. No repitas la entrevista ni toques sus datos. No instales skills que no tenía sin preguntar.
+4. Con el sí, guarda una copia llamada `antes-de-actualizar`, aplica solo lo aprobado y relee cada archivo.
+

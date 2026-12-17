@@ -10,7 +10,8 @@ No hace falta saber programar. Proyecto de la comunidad, sin relación con Meta.
 
 ## Empieza
 
-Necesitas tu cuenta de Muse. Gmail y Google Calendar son opcionales.
+Necesitas ser mayor de 18 años y tener cuenta en [muse.ai](https://muse.ai), disponible en España y el resto de la Unión
+Europea. Gmail y Google Calendar son opcionales.
 
 **1.** Copia este mensaje y pégalo en el chat de Muse (el botón para copiar está a la derecha del recuadro):
 
@@ -47,6 +48,7 @@ Cada «superpoder» (en Muse, *skill*) es una instrucción para una tarea concre
 |---|---|
 | Preparar la semana | «Prepárame la semana» |
 | Vencimientos | «Avísame antes de que caduque el seguro» |
+| Avisos de correo (necesita Gmail) | «Avísame si escribe mi gestoría» |
 | Entender un documento | «Explícame esta carta» |
 | Reclamar o devolver | «Quiero reclamar este pedido» |
 | Comparar compras | «¿Cuál de estos dos me conviene?» |
@@ -76,10 +78,17 @@ Si Muse no te entiende, pega otra vez el mensaje de [Empieza](#empieza) y elige 
 - No incluyen conectores, tareas programadas, conversaciones, ni el diario y las notas sobre personas de Muse.
 - Se guardan dentro de Muse: se pierden si borras la cuenta o usas **Reset**.
 
+## Ponerte al día
+
+El proyecto va mejorando. Si ya lo tienes instalado, pega otra vez el mensaje de [Empieza](#empieza) y elige
+«Actualizarme». Muse compara lo que tienes con lo que hay ahora, te cuenta las novedades y tú decides cuáles quieres. No
+toca tus datos y antes guarda una copia.
+
 ## Seguridad
 
 - Lee lo que instalas, o pídele a Muse que te lo explique.
 - Nunca escribas contraseñas, claves ni datos del banco.
+- Revisa en **Ajustes → Controles de datos** si tus conversaciones se usan para entrenar modelos.
 - Lee el texto definitivo antes de aprobar un envío, una publicación o un borrado.
 
 Más en los [consejos de seguridad](docs/SEGURIDAD.md).
