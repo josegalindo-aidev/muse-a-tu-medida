@@ -5,18 +5,31 @@ enviar y guarde copias para volver atrás cuando quieras. **No cambia nada sin t
 
 No hace falta saber programar. Proyecto de la comunidad, sin relación con Meta.
 
-[Empieza](#empieza) · [Qué sabe hacer](#qué-sabe-hacer) · [Copias](#copias-y-volver-atrás) · [Seguridad](#seguridad) ·
-[Guías](#guías)
+## Tu recorrido
+
+| Paso | Qué haces | Dónde |
+|---|---|---|
+| 1 | Instalar, unos minutos de chat | [Empieza](#empieza) |
+| 2 | Comprobar que puedes volver atrás | [Prueba de copias](docs/PRUEBAS.md#prueba-4--que-las-copias-funcionan) |
+| 3 | Usarlo en el día a día | [Qué sabe hacer](#qué-sabe-hacer) |
+| 4 | Ajustarlo o ponerte al día | [Guía rápida](docs/GUIA.md) y [Ponerte al día](#ponerte-al-día) |
+
+¿Algo no va? Mira [Si algo falla](#si-algo-falla).
 
 ## Empieza
 
 Necesitas ser mayor de 18 años y tener cuenta en [muse.ai](https://muse.ai), disponible en España y el resto de la Unión
 Europea. Gmail y Google Calendar son opcionales.
 
+Antes de empezar, mira en **Ajustes → Controles de datos** si quieres que tus conversaciones se usen para entrenar
+modelos.
+
 **1.** Copia este mensaje y pégalo en el chat de Muse (el botón para copiar está a la derecha del recuadro):
 
 ```text
-Lee MUSE.md en https://github.com/josegalindo-aidev/muse-a-tu-medida y enséñame el menú.
+Lee el archivo MUSE.md de
+https://github.com/josegalindo-aidev/muse-a-tu-medida
+y enséñame el menú.
 No cambies nada hasta que yo te diga que sí.
 ```
 
@@ -83,6 +96,20 @@ Si Muse no te entiende, pega otra vez el mensaje de [Empieza](#empieza) y elige 
 El proyecto va mejorando. Si ya lo tienes instalado, pega otra vez el mensaje de [Empieza](#empieza) y elige
 «Actualizarme». Muse compara lo que tienes con lo que hay ahora, te cuenta las novedades y tú decides cuáles quieres. No
 toca tus datos y antes guarda una copia.
+
+## Si algo falla
+
+| Pasa esto | Prueba esto |
+|---|---|
+| Muse dice que no puede abrir el enlace | Si te pide permiso para entrar en github.com, permítelo una vez. Si no, abre un chat nuevo y repite |
+| No te enseña el menú | Escribe: «Lee MUSE.md y enséñame las opciones del menú» |
+| Cambió algo que no querías | Di «Vuelve a la copia antes-de-instalar» |
+| No entiendes la propuesta | Di «Explícamelo con un ejemplo, sin nombres de archivo» |
+| Un superpoder no responde | Pregunta «¿Qué skills tienes instaladas?» |
+| No llegan los avisos de correo | No son inmediatos. Comprueba que Gmail sigue conectado |
+
+Si sigue sin ir, [cuéntalo aquí](https://github.com/josegalindo-aidev/muse-a-tu-medida/issues) (necesitas una cuenta
+gratuita de GitHub). No pegues datos personales: es público.
 
 ## Seguridad
 
