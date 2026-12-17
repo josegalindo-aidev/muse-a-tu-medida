@@ -1,5 +1,5 @@
 name: "comparar_compras"
 title: "Comparar compras"
-description: "Usar cuando el usuario dude entre productos, tiendas, tarifas u ofertas, o pregunte cuál le conviene. Compara por precio final y condiciones."
+description: "Usar cuando el usuario dude entre productos, tiendas, tarifas u ofertas, o pregunte cuál le conviene. Compara por precio final y condiciones. No sirve para reclamar ni devolver."
 category: "Shopping"
 include_in_prompt: false
