@@ -222,9 +222,11 @@ Lista las copias de la más reciente a la más antigua: fecha, nombre y qué con
 
 ## Restaurar
 
-1. Lee la copia y enseña, archivo por archivo, qué hay ahora, qué se recupera y qué se pierde. Espera el sí.
+1. Lee la copia y enseña qué hay ahora, qué se recupera y qué se pierde, en palabras corrientes y sin nombres de
+   archivo. Espera el sí.
 2. Antes de cambiar nada, guarda una copia del estado actual.
-3. Restaura solo lo aprobado. Pregunta qué hacer con las skills que no están en la copia o que entonces no existían.
+3. Restaura solo lo aprobado. Si hay skills que no estaban en la copia, ofrece por separado **dejarlas** o **quitarlas**,
+   cada opción con su botón si usas botones. No quites ninguna sin que lo elija.
 4. `MEMORY.md` solo se restaura si el usuario lo pide por su nombre, después de ver qué recuerdos perdería.
 5. Devuelve cada archivo a la ruta de su marca.
 6. Relee cada archivo y di qué ha quedado igual que en la copia y qué no.

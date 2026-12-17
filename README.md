@@ -101,7 +101,8 @@ toca tus datos y antes guarda una copia.
 
 | Pasa esto | Prueba esto |
 |---|---|
-| Muse dice que no puede abrir el enlace | Si te pide permiso para entrar en github.com, permítelo una vez. Si no, abre un chat nuevo y repite |
+| Muse dice que no puede abrir el enlace o que no existe | Mira que ponga `muse-a-tu-medida`, con «d», abre un chat nuevo y repite. Si te pide permiso para entrar en github.com, permítelo una vez |
+| Muse pide instalar algo en GitHub | No hace falta: el proyecto es público. Dile: «Ábrelo como una página web» |
 | No te enseña el menú | Escribe: «Lee MUSE.md y enséñame las opciones del menú» |
 | Cambió algo que no querías | Di «Vuelve a la copia antes-de-instalar» |
 | No entiendes la propuesta | Di «Explícamelo con un ejemplo, sin nombres de archivo» |
