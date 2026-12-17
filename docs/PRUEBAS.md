@@ -1,0 +1,34 @@
+# Comprueba que se nota
+
+Haz la pregunta **antes** de instalar, y repítela después en un **chat nuevo**. Guarda una captura de cada una.
+
+Las preguntas llevan «no guardes nada en memoria» a propósito. Sin eso, Muse puede apuntarlas como si fueran cosas tuyas de
+verdad.
+
+## Prueba 1 · Cómo te habla
+
+> «Quiero aprender a cocinar, pero llego a casa a las nueve y sin ganas de nada. ¿Qué hago? Es una prueba, no guardes nada en memoria.»
+
+Mira tres cosas que se pueden contar: si la recomendación va en la primera frase, cuántas líneas ocupa y si cumple lo que
+le has pedido en «cómo me hablas».
+
+## Prueba 2 · Cómo trabaja
+
+> «Dos ofertas del mismo producto. La A cuesta 19 € y el envío 6 €. La B cuesta 22 € con envío incluido. ¿Cuál me conviene? Es una prueba, no guardes nada en memoria.»
+
+Solución: la B, porque son 22 € frente a 25 €, 3 € menos. Con `comparar_compras` debería empezar por el total y enseñar la resta.
+
+Es posible que Muse ya acertara antes. Entonces mira la forma, no el resultado, y no te engañes: si sale igual, sale igual.
+
+## Prueba 3 · Que se puede deshacer
+
+Di «vuelve a la copia antes-de-instalar, solo SOUL.md» y repite la prueba 1 en otro chat nuevo.
+
+Una respuesta suelta no demuestra nada, porque Muse no contesta siempre igual. Repite cada pregunta dos o tres veces.
+
+## Prueba 4 · Que las copias funcionan
+
+1. Di «guarda una copia llamada ensayo».
+2. Pide que añada una línea a `SOUL.md`.
+3. Di «vuelve a la copia ensayo» y aprueba el cambio.
+4. Comprueba que la línea ha desaparecido y que el resto está igual, no resumido.

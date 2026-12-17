@@ -1,0 +1,5 @@
+name: "copia_de_seguridad"
+title: "Copia de seguridad"
+description: "Usar cuando el usuario pida guardar una copia de su perfil, ver sus copias, restaurar una o volver a como estaba antes."
+category: "Work and knowledge"
+include_in_prompt: false

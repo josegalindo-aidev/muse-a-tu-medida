@@ -1,0 +1,5 @@
+name: "revisar_antes_de_enviar"
+title: "Revisar antes de enviar"
+description: "Usar cuando el usuario pida revisar un correo, mensaje o publicación antes de que salga, o cuando vayas a proponerle un texto en su nombre."
+category: "Work and knowledge"
+include_in_prompt: false

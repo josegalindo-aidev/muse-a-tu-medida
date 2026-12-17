@@ -1,0 +1,5 @@
+name: "preparar_semana"
+title: "Preparar la semana"
+description: "Usar cuando el usuario pida organizar su semana, saber qué tiene por delante o decidir qué hacer primero."
+category: "Work and knowledge"
+include_in_prompt: false

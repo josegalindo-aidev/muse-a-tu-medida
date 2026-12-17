@@ -1,0 +1,5 @@
+name: "ordenar_memoria"
+title: "Ordenar la memoria"
+description: "Usar cuando el usuario quiera ver, revisar o limpiar lo que recuerdas de él, o pida una puesta a punto de sus archivos."
+category: "Work and knowledge"
+include_in_prompt: false
