@@ -107,6 +107,7 @@ toca tus datos y antes guarda una copia.
 | Cambió algo que no querías | Di «Vuelve a la copia antes-de-instalar» |
 | No entiendes la propuesta | Di «Explícamelo con un ejemplo, sin nombres de archivo» |
 | Un superpoder no responde | Pregunta «¿Qué skills tienes instaladas?» |
+| La ventana de Google se cierra nada más abrirse | Sigue sin conectarlo, es opcional. Más tarde, prueba con otro navegador o permite las ventanas emergentes de muse.ai |
 | No llegan los avisos de correo | No son inmediatos. Comprueba que Gmail sigue conectado |
 
 Si sigue sin ir, [cuéntalo aquí](https://github.com/josegalindo-aidev/muse-a-tu-medida/issues) (necesitas una cuenta

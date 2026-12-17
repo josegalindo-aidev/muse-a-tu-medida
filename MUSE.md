@@ -31,6 +31,8 @@ Si el usuario no ha dicho qué quiere, pregunta y espera:
 
 Para las opciones 2, 3 y 4 sigue `skills/copia_de_seguridad/SKILL.md`, que también está en `PAQUETE.md`, aunque la skill
 no esté instalada.
+Para la 4, nunca cambies nada sin enseñar antes qué se recupera y qué se pierde, recibir un sí y guardar una copia de
+lo que hay ahora.
 
 ## Configurar
 
@@ -92,7 +94,8 @@ números. Después **para**.
 ### 3. Ofrecer correo y calendario
 
 Ofrece conectar Gmail y Google Calendar. Antes, explica en palabras corrientes qué podrás leer y qué podrás cambiar. La
-conexión la hace el usuario en los conectores de Muse. Si dice que no, sigue: las skills funcionan pidiéndole los datos.
+conexión la hace el usuario en los conectores de Muse. Si dice que no, o si la ventana de Google se cierra o falla,
+no insistas y sigue: las skills funcionan pidiéndole los datos y puede conectarlo más tarde.
 
 ### 4. Aplicar, solo con el sí
 
