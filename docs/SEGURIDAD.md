@@ -1,3 +1,5 @@
+[← Volver al inicio](../README.md)
+
 # Consejos de seguridad
 
 ## Antes de instalar

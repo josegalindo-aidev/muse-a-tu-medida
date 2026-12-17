@@ -1,4 +1,8 @@
+[← Volver al inicio](../README.md)
+
 # Qué es cada archivo
+
+No necesitas saber esto para usar el proyecto. Es para quien quiera entender qué guarda Muse.
 
 Revisado el 2026-12-15 en la web de Muse, en **Biblioteca > Archivos del sistema**. Muse cambia a menudo: cada archivo
 lleva arriba una nota, «About this file», que dice si sigue en uso. Fíate de esa nota antes que de esta tabla.

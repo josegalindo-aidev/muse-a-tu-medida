@@ -57,12 +57,12 @@ Prepara una fusión, nunca una sustitución completa:
 Explica cada archivo en lenguaje normal: **ahora tienes**, **tendrías** y **perderías**. Ofrece el texto exacto a quien
 lo quiera ver. Pregunta qué aprueba y **para**.
 
-### Correo y calendario
+### 3. Ofrecer correo y calendario
 
 Ofrece conectar Gmail y Google Calendar. Antes, explica en palabras corrientes qué podrás leer y qué podrás cambiar. La
 conexión la hace el usuario en los conectores de Muse. Si dice que no, sigue: las skills funcionan pidiéndole los datos.
 
-### 3. Aplicar, solo con el sí
+### 4. Aplicar, solo con el sí
 
 1. Relee los originales. Si han cambiado desde la propuesta, para y enseña la diferencia.
 2. Guarda una copia llamada `antes-de-instalar` siguiendo la skill de copias. Si falla, para sin tocar nada.

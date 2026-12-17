@@ -1,3 +1,5 @@
+[← Volver al inicio](../README.md)
+
 # Guía rápida
 
 Los archivos de Muse acaban en `.md`. Es texto normal con algún símbolo (`#` para un título, `-` para una lista). Nada más.
@@ -56,4 +58,4 @@ Ninguno avisa al instante, todos miran cada cierto tiempo. Las tareas gastan uso
 4. **Prueba en un chat nuevo.**
 5. **Corrige y que lo apunte.** «Apunta esto para que no vuelva a pasar» vale más que repetirlo cada semana.
 6. **Nada de contraseñas.** Nunca, en ningún archivo.
-7. **Repasa una vez al mes** con `ordenar_memoria`.
+7. **Repasa una vez al mes:** di «Haz limpieza de memoria».

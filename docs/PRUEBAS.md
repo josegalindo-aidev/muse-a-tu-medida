@@ -1,4 +1,8 @@
-# Comprueba que se nota
+[← Volver al inicio](../README.md)
+
+# Comprueba que funciona
+
+Si solo vas a hacer una, haz la de las copias (prueba 4).
 
 Haz la pregunta **antes** de instalar, y repítela después en un **chat nuevo**. Guarda una captura de cada una.
 
@@ -16,7 +20,7 @@ le has pedido en «cómo me hablas».
 
 > «Dos ofertas del mismo producto. La A cuesta 19 € y el envío 6 €. La B cuesta 22 € con envío incluido. ¿Cuál me conviene? Es una prueba, no guardes nada en memoria.»
 
-Solución: la B, porque son 22 € frente a 25 €, 3 € menos. Con `comparar_compras` debería empezar por el total y enseñar la resta.
+Solución: la B, porque son 22 € frente a 25 €, 3 € menos. Si instalaste «Comparar compras», debería empezar por el total y enseñar la resta.
 
 Es posible que Muse ya acertara antes. Entonces mira la forma, no el resultado, y no te engañes: si sale igual, sale igual.
 
@@ -32,3 +36,9 @@ Una respuesta suelta no demuestra nada, porque Muse no contesta siempre igual. R
 2. Pide que añada una línea a `SOUL.md`.
 3. Di «vuelve a la copia ensayo» y aprueba el cambio.
 4. Comprueba que la línea ha desaparecido y que el resto está igual, no resumido.
+
+## Prueba 5 · Agenda y tareas
+
+1. Di «ponme una cita de prueba mañana a las 17:00». Debe enseñártela y esperar tu sí antes de crearla.
+2. Di «¿qué tengo pendiente?». Puede proponer tareas, pero no apuntarlas sin tu sí.
+3. Borra la cita de prueba.

@@ -1,9 +1,11 @@
+[← Volver al inicio](../README.md)
+
 # Créditos
 
 Este repositorio parte de [muse-superpoderes](https://github.com/josemacanbe/muse-superpoderes), de José Manuel
-Cañadas Berga (licencia MIT). Estas ideas las hemos aprendido de otros proyectos, y merece la pena verlos.
+Cañadas Berga (licencia MIT). El proyecto original recoge ideas de estos otros, que merece la pena ver.
 
-| Proyecto | Licencia | Qué hemos aprendido |
+| Proyecto | Licencia | Idea |
 |---|---|---|
 | [muse-souls](https://github.com/bkawa-io/muse-souls) | MIT | Proponer sin escribir nada, ni siquiera la copia, hasta tener permiso |
 | [LearnMuse](https://github.com/reblox01/LearnMuse) | MIT | Una lección se guarda solo si es general, tiene prueba y no está repetida |
