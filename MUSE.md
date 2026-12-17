@@ -39,7 +39,7 @@ Lo que no conteste se omite: no inventes datos ni dejes corchetes sin rellenar.
 
 ### 2. Proponer
 
-Recomienda la base (`copia_de_seguridad`, `revisar_antes_de_enviar`, `preparar_semana`, `ordenar_memoria`) y, de las
+Recomienda la base (`copia_de_seguridad`, `gestionar_agenda`, `revisar_tareas`, `revisar_antes_de_enviar`) y, de las
 demás, solo las que encajen con sus respuestas.
 
 Prepara una fusión, nunca una sustitución completa:
@@ -56,6 +56,11 @@ Prepara una fusión, nunca una sustitución completa:
 
 Explica cada archivo en lenguaje normal: **ahora tienes**, **tendrías** y **perderías**. Ofrece el texto exacto a quien
 lo quiera ver. Pregunta qué aprueba y **para**.
+
+### Correo y calendario
+
+Ofrece conectar Gmail y Google Calendar. Antes, explica en palabras corrientes qué podrás leer y qué podrás cambiar. La
+conexión la hace el usuario en los conectores de Muse. Si dice que no, sigue: las skills funcionan pidiéndole los datos.
 
 ### 3. Aplicar, solo con el sí
 

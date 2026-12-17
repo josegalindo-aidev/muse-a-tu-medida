@@ -32,6 +32,14 @@ Revisa este mensaje antes de que se lo mande a [persona]: [pega el texto]
 ## Organizarte
 
 ```text
+Ponme cita con [quién] el [día] por la tarde y avísame si choca con algo.
+```
+
+```text
+¿Qué tengo pendiente? Dime también qué estoy esperando de otras personas.
+```
+
+```text
 Prepárame la semana. Estas son mis citas y pendientes: [escríbelos, o di que mire tu calendario]
 ```
 

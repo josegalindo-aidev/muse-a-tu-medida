@@ -14,7 +14,8 @@ existe, añade `-2`, `-3`...
 ## Guardar
 
 1. Copia `IDENTITY.md`, `SOUL.md`, `USER.md`, `AGENTS.md`, `TOOLS.md`, `HEARTBEAT.md`, `MEMORY.md`, todos los archivos de
-   `~/workspace/custom-skills/` y `~/workspace/vencimientos.md`, si existe.
+   `~/workspace/custom-skills/` y, si existen,
+   `~/workspace/vencimientos.md` y `~/workspace/tareas.md`.
 2. Empieza el archivo con la fecha, lo que incluye y lo que no existía.
 3. Pon cada archivo entre marcas, con su ruta completa y el contenido exacto y entero, sin resumir:
 

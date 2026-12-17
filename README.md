@@ -15,6 +15,11 @@ No cambies nada hasta que yo te diga que sí.
 Muse te preguntará qué quieres hacer. Si eliges configurarlo, te hará cinco preguntas, te propondrá los cambios y
 esperará tu sí. Antes de cambiar nada guarda una copia.
 
+## Correo y calendario
+
+Con Gmail y Google Calendar conectados, Muse puede sacar citas y pendientes de tus correos y llevar tu agenda. Es
+opcional: tú decides si los conectas, y no envía ni cambia nada sin tu sí.
+
 ## Copias
 
 Después de instalar, basta con decir:
@@ -33,14 +38,16 @@ conversaciones. Tampoco el diario ni las notas sobre personas que Muse guarda ap
 | Superpoder | Di, por ejemplo |
 |---|---|
 | Copia de seguridad | «Guarda una copia» |
+| Gestionar la agenda | «Ponme cita el jueves por la tarde» |
+| Revisar mis tareas | «¿Qué tengo pendiente?» |
 | Revisar antes de enviar | «Revisa esto antes de mandarlo» |
 | Preparar la semana | «Prepárame la semana» |
-| Ordenar la memoria | «Haz limpieza de memoria» |
-| Recordar mis correcciones | «Apunta esto para que no vuelva a pasar» |
-| Comparar compras | «¿Cuál de estos dos me conviene?» |
+| Vencimientos | «Avísame antes de que caduque el seguro» |
 | Entender un documento | «Explícame esta carta» |
 | Reclamar o devolver | «Quiero reclamar este pedido» |
-| Vencimientos | «Avísame antes de que caduque el seguro» |
+| Comparar compras | «¿Cuál de estos dos me conviene?» |
+| Ordenar la memoria | «Haz limpieza de memoria» |
+| Recordar mis correcciones | «Apunta esto para que no vuelva a pasar» |
 
 Los cuatro primeros son la base; los demás se proponen según tus respuestas. Más frases en
 [ejemplos](docs/EJEMPLOS.md).

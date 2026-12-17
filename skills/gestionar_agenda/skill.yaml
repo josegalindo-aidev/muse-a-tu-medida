@@ -1,0 +1,5 @@
+name: "gestionar_agenda"
+title: "Gestionar la agenda"
+description: "Usar cuando el usuario quiera poner, mover o anular una cita o evento, buscar un hueco o saber qué tiene un día concreto."
+category: "Work and knowledge"
+include_in_prompt: false

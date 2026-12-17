@@ -1,0 +1,5 @@
+name: "revisar_tareas"
+title: "Revisar mis tareas"
+description: "Usar cuando el usuario pregunte qué tiene pendiente, apunte o cierre una tarea, o quiera saber qué espera de otros."
+category: "Work and knowledge"
+include_in_prompt: false
