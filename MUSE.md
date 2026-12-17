@@ -67,6 +67,9 @@ demás, solo las que encajen con sus respuestas.
 
 Prepara una fusión, nunca una sustitución completa:
 
+- Incorpora el texto entero de cada plantilla de `PAQUETE.md`, no solo lo que el usuario haya elegido en la entrevista.
+- Conserva el texto que ya tenían sus archivos, también el original de Muse. Si algo sobra o se contradice, enséñaselo
+  traducido, di si es un límite o una precaución y pregunta antes de quitarlo. Los límites y precauciones no se quitan.
 - Las etiquetas (`Name`, `Character`, `Vibe`, `Emoji`, `Timezone`...) se quedan **en inglés**. La app lee de ahí tu nombre.
 - `IDENTITY.md`: rellena los campos. Nombre y avatar actuales se mantienen salvo petición expresa.
 - `SOUL.md`: integra el tono elegido y conserva lo que ya estuviera personalizado.
@@ -109,8 +112,9 @@ Si se repite con las mismas respuestas, la propuesta correcta es «no hay nada q
 Para quien ya lo tiene instalado.
 
 1. Lee `PAQUETE.md` y compáralo con tus archivos y skills. No escribas nada todavía.
-2. Cuenta en palabras corrientes qué hay nuevo, qué ha cambiado y qué perdería. Si el usuario había personalizado algo,
-   dilo y proponlo conservar.
+2. Cuenta en palabras corrientes qué hay nuevo, qué ha cambiado y qué perdería. Para su forma de hablar y sus normas,
+   sigue las reglas de fusión de «Proponer»: no quites texto sin enseñarlo y preguntar.
 3. No repitas la entrevista ni toques sus datos. No instales skills que no tenía sin preguntar.
 4. Con el sí, guarda una copia llamada `antes-de-actualizar`, aplica solo lo aprobado y relee cada archivo.
+5. Cierra diciendo cómo volver atrás y pide que abra un chat nuevo y pregunte: «¿qué superpoderes tienes instalados?».
 
