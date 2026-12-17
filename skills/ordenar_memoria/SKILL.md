@@ -18,7 +18,7 @@ Primero se enseña. Solo se cambia lo que el usuario apruebe.
 ## Respuesta
 
 Una lista numerada y corta, con lo que harías en cada punto. El usuario contesta con los números que aprueba.
-Haz solo esos, relee y confirma.
+Antes de borrar o cambiar nada, guarda una copia con la skill de copias. Haz solo esos, relee y confirma.
 
 Si pide olvidar algo, usa tu procedimiento de olvido. Borrar una línea no borra la conversación de la que salió, así que
 no prometas que ha desaparecido de todas partes.

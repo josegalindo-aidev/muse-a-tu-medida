@@ -26,7 +26,7 @@ Después de instalar, basta con decir:
 | «Vuelve a la copia antes-de-instalar» | Te enseña qué cambiaría y espera tu sí |
 
 Las copias incluyen tus datos: no las envíes ni las publiques. No incluyen conectores, tareas programadas ni
-conversaciones, y se pierden si borras la cuenta o usas **Reset**.
+conversaciones. Tampoco el diario ni las notas sobre personas que Muse guarda aparte. Se pierden si borras la cuenta o usas **Reset**.
 
 ## Qué sabe hacer
 

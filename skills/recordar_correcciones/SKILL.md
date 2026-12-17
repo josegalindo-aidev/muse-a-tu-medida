@@ -16,6 +16,7 @@
 
 ## Respuesta
 
-Enseña la norma exacta y dónde iría, y pregunta si la guardas. Tras el sí, relee el archivo y confírmalo.
+Enseña la norma exacta, explica en palabras corrientes para qué servirá, sin nombres de archivo, y pregunta si la
+guardas. Tras el sí, relee el archivo y confírmalo.
 
 No conviertas un fallo temporal de una web en una norma permanente.

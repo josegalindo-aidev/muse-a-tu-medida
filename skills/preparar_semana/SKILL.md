@@ -4,11 +4,13 @@
 - **Necesita:** Mejor con el calendario conectado. Sin él, pide las citas y pendientes.
 - **Requiere tu permiso:** cambiar el calendario o crear tareas.
 
-1. Lee el calendario y los objetivos conectados. Si falta un acceso, trabaja con lo que haya y di qué no has podido ver.
-2. Separa lo fijo (citas, plazos) de lo que se puede mover.
-3. Busca choques, desplazamientos imposibles y plazos sin hueco para prepararlos.
-4. Elige **tres prioridades**. Si hay más, di qué dejarías fuera.
-5. Deja aire. Un plan sin huecos no se cumple.
+1. Lee el calendario y los objetivos conectados. Si no hay calendario, pregunta las citas y pendientes. Di qué no has
+   podido ver.
+2. Si existe `~/workspace/vencimientos.md`, incluye lo que vence esos días.
+3. Separa lo fijo (citas, plazos) de lo que se puede mover.
+4. Busca choques, desplazamientos imposibles y plazos sin hueco para prepararlos.
+5. Elige **tres prioridades**. Si hay más, di qué dejarías fuera.
+6. Deja aire. Un plan sin huecos no se cumple.
 
 ## Respuesta
 
