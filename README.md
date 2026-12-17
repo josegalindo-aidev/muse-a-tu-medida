@@ -39,8 +39,8 @@ No cambies nada hasta que yo te diga que sí.
 
 **4.** Antes de cambiar nada, guarda una copia llamada `antes-de-instalar`.
 
-> Proyecto reciente: la instalación y las copias aún se están probando. Si algo falla,
-> [cuéntalo aquí](https://github.com/josegalindo-aidev/muse-a-tu-medida/issues).
+> Instalar, copiar, actualizar y volver atrás ya se han probado. Algunos superpoderes aún se están afinando. Si algo
+> falla, [cuéntalo aquí](https://github.com/josegalindo-aidev/muse-a-tu-medida/issues).
 
 ## Qué sabe hacer
 
