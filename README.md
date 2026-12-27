@@ -138,7 +138,10 @@ tienes que tocar nada de eso.
 ### Para quien mantiene el proyecto
 
 `PAQUETE.md` se genera a partir de `config/` y `skills/`. Tras cambiar cualquiera de los dos, ejecuta
-`python3 scripts/generar_paquete.py`. Para comprobar que está al día, añade `--check`.
+`python3 scripts/generar_paquete.py`.
+
+Antes de subir cambios, ejecuta `python3 scripts/comprobar.py`. Revisa que `PAQUETE.md` esté al día, que cada
+superpoder tenga su formato y que los enlaces funcionen. GitHub lo ejecuta también en cada pull request.
 
 ## Licencia y créditos
 
