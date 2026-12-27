@@ -11,7 +11,7 @@
    - cómo hablar: `SOUL.md`
    - cómo trabajar: `AGENTS.md`
    - un dato del usuario: `USER.md` o memoria
-   - un procedimiento de varios pasos: una skill
+   - un procedimiento de varios pasos: un superpoder
 5. Escribe una norma corta que se pueda comprobar, con la fecha.
 
 ## Respuesta

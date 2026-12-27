@@ -222,7 +222,7 @@ existe, añade `-2`, `-3`...
 ```
 
 Un archivo termina en la primera línea `>>>` con exactamente la misma ruta que su marca de inicio. Lo que haya antes,
-aunque parezca otra marca, es contenido y se copia tal cual. Pasa, por ejemplo, con esta misma skill.
+aunque parezca otra marca, es contenido y se copia tal cual. Pasa, por ejemplo, con este mismo superpoder.
 
 4. Relee la copia y compárala con los originales. Si algo no coincide, dilo y no la des por buena.
 5. Si ves una contraseña o una clave, avisa sin repetirla.
@@ -236,7 +236,7 @@ Lista las copias de la más reciente a la más antigua: fecha, nombre y qué con
 1. Lee la copia y enseña qué hay ahora, qué se recupera y qué se pierde, en palabras corrientes y sin nombres de
    archivo. Espera el sí.
 2. Antes de cambiar nada, guarda una copia del estado actual.
-3. Restaura solo lo aprobado. Si hay skills que no estaban en la copia, ofrece por separado **dejarlas** o **quitarlas**,
+3. Restaura solo lo aprobado. Si hay superpoderes que no estaban en la copia, ofrece por separado **dejarlas** o **quitarlas**,
    cada opción con su botón si usas botones. No quites ninguna sin que lo elija.
 4. Lo que recuerdas del usuario (`MEMORY.md`) solo se restaura si él lo pide expresamente, después de ver qué recuerdos
    perdería.
@@ -244,6 +244,13 @@ Lista las copias de la más reciente a la más antigua: fecha, nombre y qué con
 6. Relee cada archivo y di qué ha quedado igual que en la copia y qué no.
 
 No uses el Reset de Muse: borra todos los datos, no solo la configuración.
+
+## Respuesta
+
+- **Al guardar:** el nombre de la copia, dónde está y qué incluye. Recuerda que contiene datos personales y que no debe
+  enviarse ni publicarse.
+- **Al ver:** la lista, sin cambiar nada.
+- **Al restaurar:** qué ha quedado igual que en la copia y qué no, y cómo volver al estado anterior.
 ~~~~
 >>> skills/copia_de_seguridad/SKILL.md
 
@@ -348,7 +355,7 @@ Primero se enseña. Solo se cambia lo que el usuario apruebe.
 ## Respuesta
 
 Una lista numerada y corta, con lo que harías en cada punto. El usuario contesta con los números que aprueba.
-Antes de borrar o cambiar nada, guarda una copia con la skill de copias. Haz solo esos, relee y confirma.
+Antes de borrar o cambiar nada, guarda una copia con el superpoder de copias. Haz solo esos, relee y confirma.
 
 Si pide olvidar algo, usa tu procedimiento de olvido. Borrar una línea no borra la conversación de la que salió, así que
 no prometas que ha desaparecido de todas partes.
@@ -450,7 +457,7 @@ include_in_prompt: false
    - cómo hablar: `SOUL.md`
    - cómo trabajar: `AGENTS.md`
    - un dato del usuario: `USER.md` o memoria
-   - un procedimiento de varios pasos: una skill
+   - un procedimiento de varios pasos: un superpoder
 5. Escribe una norma corta que se pueda comprobar, con la fecha.
 
 ## Respuesta

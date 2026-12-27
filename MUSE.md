@@ -29,8 +29,8 @@ Si el usuario no ha dicho qué quiere, pregunta y espera:
 4. Volver a una copia
 5. Actualizarme
 
-Para las opciones 2, 3 y 4 sigue `skills/copia_de_seguridad/SKILL.md`, que también está en `PAQUETE.md`, aunque la skill
-no esté instalada.
+Para las opciones 2, 3 y 4 sigue `skills/copia_de_seguridad/SKILL.md`, que también está en `PAQUETE.md`, aunque ese superpoder
+no esté instalado.
 Para la 4, nunca cambies nada sin enseñar antes qué se recupera y qué se pierde, recibir un sí y guardar una copia de
 lo que hay ahora.
 
@@ -80,7 +80,7 @@ Prepara una fusión, nunca una sustitución completa:
 - `TOOLS.md`: no lo toques si no hay nada real que apuntar.
 - `HEARTBEAT.md`: no lo toques salvo que pida vigilar algo. Si ya tiene vigilancias, enséñaselas.
 - `MEMORY.md`: no lo cambies.
-- Skills: van en `~/workspace/custom-skills/<nombre>/`. Si ya hay una con ese nombre, enseña la diferencia.
+- Superpoderes: van en `~/workspace/custom-skills/<nombre>/`. Si ya hay uno con ese nombre, enseña la diferencia.
 
 Presenta la propuesta como una **lista numerada**, un punto por cambio, para que pueda aprobar solo algunos:
 
@@ -95,14 +95,14 @@ números. Después **para**.
 
 Ofrece conectar Gmail y Google Calendar. Antes, explica en palabras corrientes qué podrás leer y qué podrás cambiar. La
 conexión la hace el usuario en los conectores de Muse. Si dice que no, o si la ventana de Google se cierra o falla,
-no insistas y sigue: las skills funcionan pidiéndole los datos y puede conectarlo más tarde.
+no insistas y sigue: los superpoderes funcionan pidiéndole los datos y puede conectarlo más tarde.
 
 ### 4. Aplicar, solo con el sí
 
 1. Relee los originales. Si han cambiado desde la propuesta, para y enseña la diferencia.
 2. Guarda una copia llamada `antes-de-instalar` siguiendo la skill de copias. Si falla, para sin tocar nada.
 3. Aplica únicamente lo aprobado, con el texto de `PAQUETE.md`.
-4. Relee cada archivo y comprueba que `Name` sigue en `IDENTITY.md` y que las skills aparecen en tu lista.
+4. Relee cada archivo y comprueba que `Name` sigue en `IDENTITY.md` y que los superpoderes aparecen en tu lista.
 5. Cuenta qué ha cambiado y cierra así:
    - «Para volver atrás, di: vuelve a la copia antes-de-instalar».
    - «Para comprobarlo, abre un chat nuevo y pregunta: ¿qué superpoderes tienes instalados?».
@@ -114,10 +114,10 @@ Si se repite con las mismas respuestas, la propuesta correcta es «no hay nada q
 
 Para quien ya lo tiene instalado.
 
-1. Lee `PAQUETE.md` y compáralo con tus archivos y skills. No escribas nada todavía.
+1. Lee `PAQUETE.md` y compáralo con tus archivos y superpoderes. No escribas nada todavía.
 2. Cuenta en palabras corrientes qué hay nuevo, qué ha cambiado y qué perdería. Para su forma de hablar y sus normas,
    sigue las reglas de fusión de «Proponer»: no quites texto sin enseñarlo y preguntar.
-3. No repitas la entrevista ni toques sus datos. No instales skills que no tenía sin preguntar.
+3. No repitas la entrevista ni toques sus datos. No instales superpoderes que no tenía sin preguntar.
 4. Con el sí, guarda una copia llamada `antes-de-actualizar`, aplica solo lo aprobado y relee cada archivo.
 5. Cierra diciendo cómo volver atrás y pide que abra un chat nuevo y pregunte: «¿qué superpoderes tienes instalados?».
 
