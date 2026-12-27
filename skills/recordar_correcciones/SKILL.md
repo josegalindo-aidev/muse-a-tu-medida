@@ -2,7 +2,7 @@
 
 - **Se pide así:** «Apunta esto para que no vuelva a pasar»
 - **Necesita:** Nada.
-- **Requiere tu permiso:** guardar la norma.
+- **Requiere el sí del usuario:** guardar la norma.
 
 1. Di en una frase qué ha fallado y por qué, sin excusas.
 2. Decide si la lección es **general**. Un despiste de una sola vez se arregla y no se apunta.

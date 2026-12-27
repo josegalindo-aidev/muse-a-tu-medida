@@ -2,7 +2,7 @@
 
 - **Se pide así:** «Guarda una copia»
 - **Necesita:** Nada.
-- **Requiere tu permiso:** restaurar o sobrescribir archivos.
+- **Requiere el sí del usuario:** restaurar o sobrescribir archivos.
 
 Las copias van en `~/workspace/backups/muse/`, un archivo por copia.
 
@@ -17,17 +17,25 @@ existe, añade `-2`, `-3`...
    `~/workspace/custom-skills/` y, si existen,
    `~/workspace/vencimientos.md` y `~/workspace/tareas.md`.
 2. Empieza el archivo con la fecha, lo que incluye y lo que no existía.
-3. Pon cada archivo entre marcas, con su ruta completa y el contenido exacto y entero, sin resumir:
+3. Pon cada archivo entre marcas, con el contenido exacto y entero, sin resumir. Los siete archivos de siempre llevan solo
+   su nombre; todos los demás, su ruta completa desde `~`:
 
 ```
 <<< SOUL.md
 (contenido exacto)
 >>> SOUL.md
 
-<<< custom-skills/vencimientos/SKILL.md
+<<< ~/workspace/custom-skills/vencimientos/SKILL.md
 (contenido exacto)
->>> custom-skills/vencimientos/SKILL.md
+>>> ~/workspace/custom-skills/vencimientos/SKILL.md
+
+<<< ~/workspace/vencimientos.md
+(contenido exacto)
+>>> ~/workspace/vencimientos.md
 ```
+
+Un archivo termina en la primera línea `>>>` con exactamente la misma ruta que su marca de inicio. Lo que haya antes,
+aunque parezca otra marca, es contenido y se copia tal cual. Pasa, por ejemplo, con esta misma skill.
 
 4. Relee la copia y compárala con los originales. Si algo no coincide, dilo y no la des por buena.
 5. Si ves una contraseña o una clave, avisa sin repetirla.
@@ -43,8 +51,9 @@ Lista las copias de la más reciente a la más antigua: fecha, nombre y qué con
 2. Antes de cambiar nada, guarda una copia del estado actual.
 3. Restaura solo lo aprobado. Si hay skills que no estaban en la copia, ofrece por separado **dejarlas** o **quitarlas**,
    cada opción con su botón si usas botones. No quites ninguna sin que lo elija.
-4. `MEMORY.md` solo se restaura si el usuario lo pide por su nombre, después de ver qué recuerdos perdería.
-5. Devuelve cada archivo a la ruta de su marca.
+4. Lo que recuerdas del usuario (`MEMORY.md`) solo se restaura si él lo pide expresamente, después de ver qué recuerdos
+   perdería.
+5. Devuelve cada archivo a la ruta de su marca. Los que llevan solo el nombre vuelven a donde están ahora.
 6. Relee cada archivo y di qué ha quedado igual que en la copia y qué no.
 
 No uses el Reset de Muse: borra todos los datos, no solo la configuración.

@@ -2,7 +2,7 @@
 
 - **Se pide así:** «Explícame esta carta»
 - **Necesita:** Una foto o el archivo del documento.
-- **Requiere tu permiso:** guardar datos del documento.
+- **Requiere el sí del usuario:** guardar datos del documento.
 - **Nunca hace:** contestar, firmar ni pagar.
 
 1. Lee el documento entero. Si falta una página o algo no se lee, dilo antes de explicar nada.

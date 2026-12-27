@@ -2,7 +2,7 @@
 
 - **Se pide así:** «Haz limpieza de memoria»
 - **Necesita:** Nada.
-- **Requiere tu permiso:** borrar o cambiar recuerdos.
+- **Requiere el sí del usuario:** borrar o cambiar recuerdos.
 
 Primero se enseña. Solo se cambia lo que el usuario apruebe.
 

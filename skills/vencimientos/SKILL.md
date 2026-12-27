@@ -2,7 +2,7 @@
 
 - **Se pide así:** «Avísame antes de que caduque el seguro»
 - **Necesita:** El calendario, si quieres avisos en él.
-- **Requiere tu permiso:** crear avisos.
+- **Requiere el sí del usuario:** crear avisos.
 - **Nunca hace:** cancelar, renovar ni pagar.
 
 1. Apunta para cada uno: qué es, fecha, cada cuánto se repite y con cuánta antelación avisar.

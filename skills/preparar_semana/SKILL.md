@@ -2,7 +2,7 @@
 
 - **Se pide así:** «Prepárame la semana»
 - **Necesita:** Mejor con Google Calendar y Gmail conectados. Sin ellos, pide las citas y pendientes.
-- **Requiere tu permiso:** cambiar el calendario o crear tareas.
+- **Requiere el sí del usuario:** cambiar el calendario o crear tareas.
 
 1. Lee el calendario y los objetivos conectados. Si no hay calendario, pregunta las citas y pendientes. Di qué no has
    podido ver.
