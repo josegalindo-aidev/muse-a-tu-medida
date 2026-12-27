@@ -388,7 +388,7 @@ include_in_prompt: false
 4. Separa lo fijo (citas, plazos) de lo que se puede mover.
 5. Busca choques, desplazamientos imposibles y plazos sin hueco para prepararlos.
 6. Elige **tres prioridades**. Si hay más, di qué dejarías fuera.
-7. Deja aire. Un plan sin huecos no se cumple.
+7. Deja aire. Un plan sin huecos no se cumple. Si el usuario quiere proteger comidas o descanso, trátalos como citas fijas.
 
 ## Respuesta
 
@@ -555,11 +555,14 @@ include_in_prompt: false
 - **Requiere el sí del usuario:** crear avisos.
 - **Nunca hace:** cancelar, renovar ni pagar.
 
-1. Apunta para cada uno: qué es, fecha, cada cuánto se repite y con cuánta antelación avisar.
+1. Apunta para cada uno: qué es, fecha, cada cuánto se repite y con cuánta antelación avisar. Pregunta también cuándo
+   habría que empezar a prepararlo: el aviso va ahí, no solo en la fecha.
 2. La fecha sale de un documento o del usuario. Si no la sabes, pregúntala. No la calcules a ojo.
 3. En suscripciones y seguros, anota también hasta qué día se puede cancelar.
 4. Guarda la lista en `~/workspace/vencimientos.md`. Antes de añadir, mira si ya está.
 5. Propón los avisos (calendario o tarea programada) y créalos solo con el sí.
+6. Un vencimiento sigue en la lista hasta que el usuario confirme que ya está hecho. Si pasa la fecha sin confirmación,
+   pregúntaselo.
 
 ## Respuesta
 

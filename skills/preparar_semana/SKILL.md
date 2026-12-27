@@ -12,7 +12,7 @@
 4. Separa lo fijo (citas, plazos) de lo que se puede mover.
 5. Busca choques, desplazamientos imposibles y plazos sin hueco para prepararlos.
 6. Elige **tres prioridades**. Si hay más, di qué dejarías fuera.
-7. Deja aire. Un plan sin huecos no se cumple.
+7. Deja aire. Un plan sin huecos no se cumple. Si el usuario quiere proteger comidas o descanso, trátalos como citas fijas.
 
 ## Respuesta
 
