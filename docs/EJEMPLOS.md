@@ -59,6 +59,10 @@ Guarda una copia llamada [antes-de-probar].
 Enséñame lo que recuerdas de mí y dime qué está desfasado.
 ```
 
+```text
+Apunta esto para que no vuelva a pasar: [lo que ha fallado]
+```
+
 ## Crea el tuyo
 
 Haz una tarea una vez con Muse, corrige hasta que esté bien y dile:

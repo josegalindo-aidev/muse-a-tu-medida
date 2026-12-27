@@ -26,14 +26,14 @@ Es posible que Muse ya acertara antes. Entonces mira la forma, no el resultado, 
 
 ## Prueba 3 · Que se puede deshacer
 
-Di «vuelve a la copia antes-de-instalar, solo SOUL.md» y repite la prueba 1 en otro chat nuevo.
+Di «vuelve a la copia antes-de-instalar, solo la parte de cómo me hablas» y repite la prueba 1 en otro chat nuevo.
 
 Una respuesta suelta no demuestra nada, porque Muse no contesta siempre igual. Repite cada pregunta dos o tres veces.
 
 ## Prueba 4 · Que las copias funcionan
 
 1. Di «guarda una copia llamada ensayo».
-2. Pide que añada una línea a `SOUL.md`.
+2. Pide que añada una línea a cómo te habla.
 3. Di «vuelve a la copia ensayo» y aprueba el cambio.
 4. Comprueba que la línea ha desaparecido y que el resto está igual, no resumido.
 

@@ -1,7 +1,7 @@
 # Muse a tu medida
 
 Convierte Muse, el asistente de Meta, en tu asistente personal: que lleve tu agenda y tus tareas, revise lo que vas a
-enviar y guarde copias para volver atrás cuando quieras. **No cambia nada sin tu sí.**
+enviar y guarde copias para volver atrás cuando quieras. **Está pensado para no cambiar nada sin tu sí.**
 
 No hace falta saber programar. Proyecto de la comunidad, sin relación con Meta.
 
@@ -50,7 +50,7 @@ Cada «superpoder» (en Muse, *skill*) es una instrucción para una tarea concre
 
 | Superpoder | Di, por ejemplo |
 |---|---|
-| Gestionar la agenda | «Ponme cita el jueves por la tarde» |
+| Gestionar la agenda | «Ponme cita con el dentista el jueves por la tarde» |
 | Revisar mis tareas | «¿Qué tengo pendiente?» |
 | Revisar antes de enviar | «Revisa esto antes de mandarlo» |
 | Copia de seguridad | «Guarda una copia» |
@@ -64,7 +64,7 @@ Cada «superpoder» (en Muse, *skill*) es una instrucción para una tarea concre
 | Avisos de correo (necesita Gmail) | «Avísame si escribe mi gestoría» |
 | Entender un documento | «Explícame esta carta» |
 | Reclamar o devolver | «Quiero reclamar este pedido» |
-| Comparar compras | «¿Cuál de estos dos me conviene?» |
+| Comparar compras | «¿Cuál me conviene comprar?» |
 | Ordenar la memoria | «Haz limpieza de memoria» |
 | Recordar mis correcciones | «Apunta esto para que no vuelva a pasar» |
 

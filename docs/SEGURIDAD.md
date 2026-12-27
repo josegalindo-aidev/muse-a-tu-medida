@@ -4,8 +4,8 @@
 
 ## Lo primero que conviene revisar
 
-- **Entrenamiento:** el uso de tus conversaciones para entrenar modelos viene activado. Se cambia en **Ajustes → Controles
-  de datos**.
+- **Entrenamiento:** puede estar activado el uso de tus conversaciones para entrenar modelos. Compruébalo y cámbialo en
+  **Ajustes → Controles de datos**.
 - **Borrar no es olvidar del todo:** después de borrar algo, Muse puede seguir recordando lo que aprendió de ello.
 - **Reset no tiene vuelta atrás:** borra conversaciones, archivos, tareas y también tus copias.
 
@@ -41,6 +41,5 @@ Los menús de Muse cambian: si no lo encuentras ahí, pregúntale dónde está.
 - No pegues código, datos de clientes ni documentos internos en una cuenta personal.
 - Si ves una fuga de datos o un error grave, avisa a tu empresa o al proveedor.
 
-Para saber más: [decálogo de la AEPD](https://www.aepd.es/prensa-y-comunicacion/notas-de-prensa/aepd-publica-decalogo-recomendaciones-proteger-privacidad-al-usar-ia),
-[guía de INCIBE](https://www.incibe.es/ciudadania/blog/configuraciones-de-privacidad-y-recomendaciones-en-herramientas-de-ia-como-proteger)
-y [uso responsable según OpenAI](https://openai.com/es-ES/academy/responsible-and-safe-use/).
+Para saber más: [decálogo de la AEPD](https://www.aepd.es/prensa-y-comunicacion/notas-de-prensa/aepd-publica-decalogo-recomendaciones-proteger-privacidad-al-usar-ia)
+y [guía de INCIBE](https://www.incibe.es/ciudadania/blog/configuraciones-de-privacidad-y-recomendaciones-en-herramientas-de-ia-como-proteger).
