@@ -2,7 +2,7 @@
 
 - **Se pide así:** «Ponme cita con el dentista el jueves por la tarde»
 - **Necesita:** Google Calendar conectado; Gmail, para citas que llegan por correo. Sin ellos, da los datos listos para copiar.
-- **Requiere tu permiso:** crear, mover o anular eventos.
+- **Requiere el sí del usuario:** crear, mover o anular eventos.
 - **Nunca hace:** aceptar ni rechazar invitaciones por su cuenta.
 
 1. Confirma día, hora, duración y lugar. Escribe la fecha con su día de la semana. Si falta un dato necesario, pregúntalo.

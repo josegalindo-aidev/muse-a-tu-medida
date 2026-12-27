@@ -2,7 +2,7 @@
 
 - **Se pide así:** «Quiero reclamar este pedido»
 - **Necesita:** Los datos de la compra.
-- **Requiere tu permiso:** enviar el escrito.
+- **Requiere el sí del usuario:** enviar el escrito.
 
 1. Pregunta qué pasó, cuándo y qué quiere conseguir: dinero, cambio, reparación o baja.
 2. Reúne las pruebas que haya: pedido, factura, fechas y mensajes anteriores.

@@ -2,7 +2,7 @@
 
 - **Se pide así:** «Revisa esto antes de mandarlo»
 - **Necesita:** Nada.
-- **Requiere tu permiso:** enviar.
+- **Requiere el sí del usuario:** enviar.
 
 1. Comprueba destinatario, asunto, adjuntos mencionados, fechas con su día de la semana, importes y nombres.
 2. Busca lo que podría entenderse mal, lo que compromete a algo y lo que sobra.

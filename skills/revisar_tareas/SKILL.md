@@ -2,7 +2,7 @@
 
 - **Se pide así:** «¿Qué tengo pendiente?»
 - **Necesita:** Nada. Aprovecha Gmail y la aplicación de tareas si están conectados.
-- **Requiere tu permiso:** marcar como hecha, borrar o crear avisos.
+- **Requiere el sí del usuario:** marcar como hecha, borrar o crear avisos.
 
 1. Usa la aplicación de tareas conectada. Si no hay, guarda la lista en `~/workspace/tareas.md`.
 2. Apunta de cada una: qué es, para cuándo, y si depende de otra persona, de quién. No inventes plazos.

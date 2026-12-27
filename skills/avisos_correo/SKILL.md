@@ -2,7 +2,7 @@
 
 - **Se pide así:** «Avísame si escribe mi gestoría»
 - **Necesita:** Gmail conectado.
-- **Requiere tu permiso:** crear, cambiar o quitar avisos.
+- **Requiere el sí del usuario:** crear, cambiar o quitar avisos.
 - **Nunca hace:** contestar, reenviar, borrar ni marcar correos.
 
 1. Pregunta de quién o sobre qué avisar, y cuándo no molestar.

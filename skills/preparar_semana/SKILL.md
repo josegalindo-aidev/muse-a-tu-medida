@@ -2,7 +2,7 @@
 
 - **Se pide así:** «Prepárame la semana»
 - **Necesita:** Mejor con Google Calendar y Gmail conectados. Sin ellos, pide las citas y pendientes.
-- **Requiere tu permiso:** cambiar el calendario o crear tareas.
+- **Requiere el sí del usuario:** cambiar el calendario o crear tareas.
 
 1. Lee el calendario y los objetivos conectados. Si no hay calendario, pregunta las citas y pendientes. Di qué no has
    podido ver.
@@ -12,7 +12,7 @@
 4. Separa lo fijo (citas, plazos) de lo que se puede mover.
 5. Busca choques, desplazamientos imposibles y plazos sin hueco para prepararlos.
 6. Elige **tres prioridades**. Si hay más, di qué dejarías fuera.
-7. Deja aire. Un plan sin huecos no se cumple.
+7. Deja aire. Un plan sin huecos no se cumple. Si el usuario quiere proteger comidas o descanso, trátalos como citas fijas.
 
 ## Respuesta
 

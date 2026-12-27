@@ -46,7 +46,7 @@ Muse la escribe solo, así que aquí tu trabajo es revisar, no redactar. Una vez
 |---|---|---|
 | Algo a una hora | una tarea programada | «Cada lunes a las nueve, resumen de la semana» |
 | Un repaso cada cierto rato | una línea en HEARTBEAT | «Avísame si mi gestoría pide algo» |
-| Saber si cambia una página pública | un hook | «Avísame si baja este precio. Enséñame el ensayo antes de activarlo» |
+| Saber si cambia una página pública | una vigilancia de página (en Muse, un *hook*) | «Avísame si baja este precio. Enséñame el ensayo antes de activarlo» |
 
 Ninguno avisa al instante, todos miran cada cierto tiempo. Las tareas gastan uso de tu plan. Empieza con una.
 
