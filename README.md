@@ -141,7 +141,8 @@ tienes que tocar nada de eso.
 `python3 scripts/generar_paquete.py`.
 
 Antes de subir cambios, ejecuta `python3 scripts/comprobar.py`. Revisa que `PAQUETE.md` esté al día, que cada
-superpoder tenga su formato y que los enlaces funcionen. GitHub lo ejecuta también en cada pull request.
+superpoder tenga su formato, que ninguno sea demasiado largo ni contenga órdenes peligrosas y que los
+enlaces funcionen. GitHub lo ejecuta también en cada pull request.
 
 ## Licencia y créditos
 

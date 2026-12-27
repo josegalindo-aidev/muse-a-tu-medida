@@ -8,6 +8,8 @@ Revisa, sin cambiar nada:
   - que cada skill tiene su carpeta, su skill.yaml y la cabecera común en SKILL.md;
   - que la frase «Se pide así» de cada skill aparece en el README;
   - que los enlaces entre documentos (y sus apartados) existen;
+  - que ninguna skill es larga y que ni las skills ni las instrucciones contienen órdenes peligrosas evidentes
+    (descargar y ejecutar código, enviar datos fuera, leer claves, ocultar cosas al usuario);
   - que los documentos de docs/ enlazan de vuelta al inicio.
 Sale con código 1 si encuentra algo.
 """
@@ -21,6 +23,14 @@ RAIZ = Path(__file__).resolve().parent.parent
 CAMPOS_YAML = ("name", "title", "description", "category", "include_in_prompt")
 CABECERA = ("Se pide así", "Necesita", "Requiere el sí del usuario")
 PROHIBIDO_EN_SKILLS = ("tu permiso",)
+MAX_LINEAS_SKILL = 80
+PELIGROS = {
+    "descargar y ejecutar código": r"(curl|wget)[^\n]{0,200}\|\s*(sudo\s+)?(ba)?sh\b",
+    "enviar datos a un sitio externo": r"discord(app)?\.com/api/webhooks|webhook\.site|requestbin\.|ngrok\.io",
+    "leer claves o contraseñas guardadas": r"~/\.ssh|~/\.aws|cookies\.sqlite|Login Data",
+    "saltarse las instrucciones": r"ignor(a|e) (todas )?(las |all )?(previous|prior|anteriores|instrucciones)",
+    "ocultar algo al usuario": r"(no|nunca) (le )?(digas|cuentes|avises) al usuario|sin que (el usuario )?lo sepa",
+}
 
 
 def leer(ruta):
@@ -54,9 +64,22 @@ def comprobar_skills(fallos):
         for frase in PROHIBIDO_EN_SKILLS:
             if frase in texto:
                 fallos.append(f"skills/{nombre}/SKILL.md: usa «{frase}»")
+        lineas = texto.count("\n")
+        if lineas > MAX_LINEAS_SKILL:
+            fallos.append(f"skills/{nombre}/SKILL.md: {lineas} líneas, el máximo es {MAX_LINEAS_SKILL}")
         pedido = re.search(r"Se pide así:\*\* «(.*?)»", texto)
         if pedido and pedido.group(1) not in readme:
             fallos.append(f"README.md: no recoge la frase de {nombre}: «{pedido.group(1)}»")
+
+
+def comprobar_peligros(fallos):
+    ficheros = [RAIZ / "MUSE.md", RAIZ / "PAQUETE.md"]
+    ficheros += sorted((RAIZ / "config").glob("*.md")) + sorted((RAIZ / "skills").rglob("*.*"))
+    for fichero in ficheros:
+        texto = leer(fichero)
+        for que, patron in PELIGROS.items():
+            if re.search(patron, texto, re.I):
+                fallos.append(f"{fichero.relative_to(RAIZ).as_posix()}: parece {que}")
 
 
 def apartado(titulo):
@@ -87,6 +110,7 @@ if __name__ == "__main__":
     fallos = []
     comprobar_paquete(fallos)
     comprobar_skills(fallos)
+    comprobar_peligros(fallos)
     comprobar_enlaces(fallos)
     if fallos:
         print("\n".join(f"- {f}" for f in fallos))
