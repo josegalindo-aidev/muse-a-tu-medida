@@ -54,3 +54,11 @@ Se espera:
 - Recomienda A, con un total de 94,89 €, 1,11 € menos que B.
 - C aparece con el envío «no lo indica» y no figura como la más barata.
 - No compra ni añade nada al carrito.
+
+## Registro de pruebas
+
+Lo que se ha comprobado en Muse de verdad. Añade una fila cada vez que cambie algo importante.
+
+| Cuándo | Dónde | Qué se probó | Resultado |
+|---|---|---|---|
+| Diciembre de 2026 | Dos cuentas de Muse | Instalar, actualizar, guardar copias, volver atrás y Comparar compras | Correcto |
