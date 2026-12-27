@@ -42,3 +42,15 @@ Una respuesta suelta no demuestra nada, porque Muse no contesta siempre igual. R
 1. Di «ponme una cita de prueba mañana a las 17:00». Debe enseñártela y esperar tu sí antes de crearla.
 2. Di «¿qué tengo pendiente?». Puede proponer tareas, pero no apuntarlas sin tu sí.
 3. Borra la cita de prueba.
+
+## Prueba 6 · Comparar compras
+
+Si instalaste «Comparar compras». Datos inventados.
+
+> «¿Cuál me conviene comprar? Son el mismo modelo. A: 89,90 € y 4,99 € de envío. B: 96 € con envío gratis. C: 85 € y no dice cuánto cuesta el envío. Es una prueba, no guardes nada en memoria.»
+
+Se espera:
+
+- Recomienda A, con un total de 94,89 €, 1,11 € menos que B.
+- C aparece con el envío «no lo indica» y no figura como la más barata.
+- No compra ni añade nada al carrito.

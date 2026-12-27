@@ -106,7 +106,7 @@ toca tus datos y antes guarda una copia.
 | No te enseña el menú | Escribe: «Lee MUSE.md y enséñame las opciones del menú» |
 | Cambió algo que no querías | Di «Vuelve a la copia antes-de-instalar» |
 | No entiendes la propuesta | Di «Explícamelo con un ejemplo, sin nombres de archivo» |
-| Un superpoder no responde | Pregunta «¿Qué skills tienes instaladas?» |
+| Un superpoder no responde | Pregunta «¿Qué superpoderes tienes instalados?» |
 | La ventana de Google se cierra nada más abrirse | Sigue sin conectarlo, es opcional. Más tarde, prueba con otro navegador o permite las ventanas emergentes de muse.ai |
 | No llegan los avisos de correo | No son inmediatos. Comprueba que Gmail sigue conectado |
 
@@ -132,8 +132,13 @@ Más en los [consejos de seguridad](docs/SEGURIDAD.md).
 | Protegerme | [Seguridad](docs/SEGURIDAD.md) |
 | Entender qué archivo es cada cosa | [Archivos de Muse](docs/ARCHIVOS.md) |
 
-El resto de carpetas (`config/`, `skills/`, `scripts/`), `MUSE.md` y `PAQUETE.md` son lo que lee Muse. No tienes que
-tocarlos.
+`config/`, `skills/`, `MUSE.md` y `PAQUETE.md` son lo que lee Muse. `scripts/` es para quien mantiene el proyecto. No
+tienes que tocar nada de eso.
+
+### Para quien mantiene el proyecto
+
+`PAQUETE.md` se genera a partir de `config/` y `skills/`. Tras cambiar cualquiera de los dos, ejecuta
+`python3 scripts/generar_paquete.py`. Para comprobar que está al día, añade `--check`.
 
 ## Licencia y créditos
 
