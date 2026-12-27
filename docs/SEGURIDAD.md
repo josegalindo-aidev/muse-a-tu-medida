@@ -15,6 +15,9 @@ Los menús de Muse cambian: si no lo encuentras ahí, pregúntale dónde está.
 
 - Son instrucciones para un asistente con acceso a tus cosas. Lee lo que instalas, o pídele a Muse que te lo explique.
 - Estas notas orientan a Muse, no lo bloquean. Los límites de verdad son los permisos de cada conector y las aprobaciones.
+- Ningún proyecto puede prometer que sea seguro al cien por cien. Este incluye una comprobación automática
+  (`scripts/comprobar.py`) que busca órdenes peligrosas evidentes: descargar y ejecutar código, enviar datos a un sitio
+  externo, leer claves guardadas o ocultarte algo. No detecta todo ni sustituye a que leas lo que instalas.
 
 ## Tus datos
 
